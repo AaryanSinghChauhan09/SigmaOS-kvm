@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kvm-maintenance
-description: Maintain SigmaOS-kvm (sigmaos): SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
+description: "Maintain SigmaOS-kvm (sigmaos): SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher."
 ---
 
 # SigmaOS-kvm Maintenance & Parity Skill
