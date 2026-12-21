@@ -3,7 +3,7 @@ name = "sigmaos-kvm"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-kvm"
+description = "SigmaOS KVM virtualization helper â status, VM listing, and QEMU/KVM guest launcher."
 [[bin]]
 name = "sigmaos-kvm"
 path = "src/main.rs"
