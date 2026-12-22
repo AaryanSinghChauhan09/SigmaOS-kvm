@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  kvm_helper
+- Provides:  `kvm_helper`
 - Depends on:  sigmaos-qemu
 - Interconnect hook: `tools-sigmaos.sh`
 
