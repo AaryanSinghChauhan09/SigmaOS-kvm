@@ -6,7 +6,7 @@
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-kvm`
 - **Tests:** `tests/` present
 - **Provides:** `kvm_helper`
-- **Depends on:** `sigmaos-qemu`
+- **Depends on:** `SigmaOS-qemu`
 
 ## Next milestone
 
@@ -64,3 +64,4 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — declared dependency
+

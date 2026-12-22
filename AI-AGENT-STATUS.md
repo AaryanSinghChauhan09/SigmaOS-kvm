@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** kvm_helper
-- **Depends on:** sigmaos-qemu
+- **Depends on:** SigmaOS-qemu
 
 ## What's next
 
