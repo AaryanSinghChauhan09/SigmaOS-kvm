@@ -19,9 +19,7 @@ bash -n clean; subcommands verified
 ## Quick start
 
 ```sh
-cargo build --release
-cargo run --release --
-# or install: cargo install --path .
+(no build recipe — see AGENTS.md)
 ```
 
 ```sh
@@ -37,10 +35,7 @@ cargo run --release --
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+(no build recipe — see AGENTS.md)
 ```
 
 ## Agent notes
@@ -63,4 +58,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — declared dependency
+- [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
