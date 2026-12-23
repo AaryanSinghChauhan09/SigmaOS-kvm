@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-kvm
 - **Description:** SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-kvm`
-- **Language:** rust · **Maturity:** Stable
+- **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-kvm`
+- **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
