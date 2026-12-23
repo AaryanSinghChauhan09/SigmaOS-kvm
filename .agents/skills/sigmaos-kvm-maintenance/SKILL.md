@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-kvm` code, tests, manifests, or docum
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "kvm_helper" |
-| **Depends on** | "sigmaos-qemu" |
+| **Depends on** | "SigmaOS-qemu" |
 
 ## 2. Current Status
 
