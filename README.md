@@ -64,4 +64,3 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — declared dependency
-
