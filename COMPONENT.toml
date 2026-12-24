@@ -10,7 +10,7 @@ format = "source"
 id = "sigmaos-kvm"
 language = "shell"
 license = "GPL-3.0-or-later"
-description = "SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher."
+description = "KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher."
 
 [component.metadata]
 category = "sigmaos"

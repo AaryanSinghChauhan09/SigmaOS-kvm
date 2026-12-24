@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-kvm
-- **Description:** SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
+- **Description:** KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
 - **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-kvm`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1

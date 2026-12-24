@@ -1,6 +1,6 @@
 # SigmaOS-kvm Component Wiki
 
-SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
+KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
 
 ## Overview
 

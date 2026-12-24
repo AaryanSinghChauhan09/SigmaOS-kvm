@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-kvm` code, tests, manifests, or docum
 |-------|-------|
 | **Name** | `SigmaOS-kvm` |
 | **Kebab** | `kvm` |
-| **Description** | SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
+| **Description** | KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
 | **Version** | 1.0.0 |
 | **Kind** | cli_tool |
 | **Category** | Utilities |

@@ -1,6 +1,6 @@
 # SigmaOS-kvm
 
-- **Description:** SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
+- **Description:** KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
 - **Kind:** cli_tool
 - **Language:** Rust · **Maturity:** Stable
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-kvm`
@@ -58,4 +58,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
+- [SigmaOS-qemu](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu) — QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.

@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** sigmaos-kvm
-- **Description:** SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
+- **Description:** KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
